@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0F19">
+  <meta name="description" content="ZENORA Enterprise Group — Digital Solutions and Global Business Connections.">
+  <title>ZENORA Enterprise Group | Your Vision. Our Creativity. Our Global Connections.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--purple:#24104F;--cyan:#06D6D6;--ink:#0B0F19;--white:#fff;--muted:#a9afc2;--line:rgba(255,255,255,.1)}
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(11,15,25,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px;font-family:"Space Grotesk";font-weight:700;letter-spacing:.5px}
+    .logo-mark{width:48px;height:48px;display:grid;place-items:center;border:2px solid #06D6D6;border-radius:12px;color:#06D6D6;font:700 28px "Space Grotesk";box-shadow:0 0 18px #06d6d644}
+    .brand small{display:block;font:600 9px "DM Sans";letter-spacing:3px;color:var(--cyan)}
+    .links{display:flex;gap:25px;align-items:center;font-size:13px;color:#d5d8e2}
+    .links a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:8px;background:linear-gradient(110deg,var(--purple),#5830a2);border:1px solid rgba(255,255,255,.15);font-weight:700;font-size:14px;box-shadow:0 8px 30px #24104f55}
+    .btn.alt{background:transparent;border-color:var(--cyan);color:var(--cyan);box-shadow:none}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:7px;padding:8px 12px;font-size:20px}
+    .hero{position:relative;overflow:hidden;padding:110px 0 100px;background:radial-gradient(ellipse at 75% 20%,#24104f 0,transparent 42%),radial-gradient(ellipse at 10% 90%,#063c48 0,transparent 35%)}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #06d6d622;border-radius:50%;right:-120px;top:40px;box-shadow:0 0 0 40px #06d6d60a,0 0 0 90px #06d6d607}
+    .eyebrow{color:var(--cyan);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12}
+    h1{font-size:clamp(42px,7vw,76px);max-width:790px;margin:20px 0}
+    h1 span{background:linear-gradient(90deg,#fff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{color:#c0c6d5;max-width:620px;font-size:17px;margin-bottom:30px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}
+    .hero-note{margin-top:58px;color:#9ca5b9;font-size:12px;letter-spacing:1.4px}
+    section{padding:88px 0}
+    .section-head{max-width:680px;margin-bottom:38px}
+    .section-head h2{font-size:clamp(30px,4vw,46px);margin:12px 0}
+    .section-head p,.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,#151b2b,#101522);border:1px solid var(--line);border-radius:16px;padding:28px}
+    .card .num{color:var(--cyan);font:700 13px "Space Grotesk";letter-spacing:2px}
+    .card h3{font-size:22px;margin:13px 0}
+    .card p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{padding:23px;border:1px solid var(--line);border-radius:13px;background:#111725}
+    .service b{display:block;margin:9px 0}
+    .service p{font-size:13px;color:var(--muted);margin:0}
+    .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+    .industries{display:flex;flex-wrap:wrap;gap:10px}
+    .pill{padding:11px 16px;border:1px solid #ffffff22;border-radius:30px;color:#d7dbea;background:#ffffff06;font-size:13px}
+    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}
+    .statement{border-left:3px solid var(--cyan);padding:20px 25px;background:linear-gradient(90deg,#06d6d610,transparent);font:600 23px "Space Grotesk"}
+    .contact{background:linear-gradient(130deg,#24104f,#101c2a 75%);border:1px solid #ffffff18;border-radius:20px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+    .contact p{color:#c5cada}
+    .contact-list{display:grid;gap:13px;align-content:center}
+    .contact-list a,.contact-list div{padding:13px 15px;background:#ffffff0c;border:1px solid #ffffff17;border-radius:9px}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:#8e96aa;font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:760px){.links{display:none;position:absolute;top:78px;left:0;right:0;padding:20px 5%;background:#0b0f19;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{padding:82px 0 70px}.grid,.about,.contact{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}section{padding:65px 0}}
+    @media(max-width:460px){.services{grid-template-columns:1fr}.logo-mark{width:42px;height:42px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home">
+        <span class="logo-mark">Z</span>
+        <span>ZENORA<small>ENTERPRISE GROUP</small></span>
+      </a>
+      <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+      <div class="links">
+        <a href="#about">About</a><a href="#divisions">Divisions</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact">Contact</a>
+      </div>
+      <a class="btn nav-cta" href="#contact">Let’s Talk</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow">Digital Solutions · Global Connections</div>
+      <h1>Your Vision.<br><span>Our Creativity.</span><br>Our Global Connections.</h1>
+      <p>We help businesses build a stronger digital presence, create meaningful brand experiences, and explore new opportunities through strategic business connections.</p>
+      <div class="actions"><a class="btn" href="#contact">Start a Conversation</a><a class="btn alt" href="#services">Explore Our Services</a></div>
+      <div class="hero-note">BASED IN ADDIS ABABA, ETHIOPIA · SERVING LOCAL & INTERNATIONAL MARKETS</div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <div class="eyebrow">Who We Are</div>
+        <div class="section-head"><h2>Building ideas into business opportunities.</h2><p>ZENORA Enterprise Group is an emerging business initiative focused on digital solutions and international business connections. We aim to support organizations with creative, practical, and growth-oriented services.</p></div>
+      </div>
+      <div class="statement">“We connect creativity, technology, and business ambition to help organizations move forward.”</div>
+    </div>
+  </section>
+
+  <section id="divisions" style="background:#0e1421">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Our Structure</div><h2>Two focused divisions. One shared vision.</h2><p>Our work is organized around two complementary areas.</p></div>
+      <div class="grid">
+        <article class="card"><div class="num">01 / DIGITAL</div><h3>Digital Solutions</h3><p>Digital marketing, website development, branding, and practical digital transformation support for businesses and organizations.</p></article>
+        <article class="card"><div class="num">02 / GLOBAL</div><h3>International Business</h3><p>Business opportunity research and connection support. Any brokerage or trade activity is subject to applicable licensing, due diligence, and written agreements.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What We Do</div><h2>Services designed for progress.</h2><p>Service scope, timelines, and pricing are agreed with each client before work begins.</p></div>
+      <div class="services">
+        <div class="service"><span class="dot"></span><b>Digital Marketing</b><p>Social media strategy, content planning, and campaign support.</p></div>
+        <div class="service"><span class="dot"></span><b>Website Development</b><p>Modern, responsive websites that communicate your business clearly.</p></div>
+        <div class="service"><span class="dot"></span><b>Branding & Identity</b><p>Visual identity, brand assets, and consistent brand presentation.</p></div>
+        <div class="service"><span class="dot"></span><b>Digital Transformation</b><p>Practical guidance to improve digital workflows and customer experience.</p></div>
+        <div class="service"><span class="dot"></span><b>Business Opportunity Research</b><p>Initial research and structured exploration of potential opportunities.</p></div>
+        <div class="service"><span class="dot"></span><b>International Connections</b><p>Introductions and coordination, subject to due diligence and legal requirements.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="industries" style="background:#0e1421">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Who We Aim to Support</div><h2>Across industries and markets.</h2><p>We are building our service focus around organizations with clear goals and a willingness to grow.</p></div>
+      <div class="industries">
+        <span class="pill">Hotels & Hospitality</span><span class="pill">Manufacturing</span><span class="pill">Real Estate</span><span class="pill">Large Organizations</span><span class="pill">Import & Export</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div><div class="eyebrow">Let’s Connect</div><h2>Have a project or an opportunity?</h2><p>Tell us what you are working on. We can arrange a conversation and discuss a suitable next step.</p><p><b>Location:</b> Addis Ababa, Ethiopia<br><b>Operations:</b> Remote & digital<br><b>Meetings:</b> By appointment</p></div>
+        <div class="contact-list">
+          <a href="mailto:zmengestu26@gmail.com">Email: zmengestu26@gmail.com</a>
+          <a href="tel:+251963334246">Phone: +251 96 333 4246</a>
+          <a href="https://wa.me/251963334246" target="_blank" rel="noopener">WhatsApp: Chat with us</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn: Connect with us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> ZENORA Enterprise Group. All rights reserved.</span><span>Your Vision. Our Creativity. Our Global Connections.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+</body>
+</html>
