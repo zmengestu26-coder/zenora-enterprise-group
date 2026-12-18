@@ -60,6 +60,15 @@
     .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
     @media(max-width:760px){.links{display:none;position:absolute;top:78px;left:0;right:0;padding:20px 5%;background:#0b0f19;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{padding:82px 0 70px}.grid,.about,.contact{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}section{padding:65px 0}}
     @media(max-width:460px){.services{grid-template-columns:1fr}.logo-mark{width:42px;height:42px}}
+ .lang-btn {
+  background: transparent;
+  border: 1px solid var(--cyan);
+  color: var(--cyan);
+  border-radius: 7px;
+  padding: 9px 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
   </style>
 </head>
 <body>
@@ -74,6 +83,7 @@
       <div class="links">
         <a href="#about">About</a><a href="#divisions">Divisions</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact">Contact</a>
       </div>
+      <button class="lang-btn" id="languageToggle" type="button">አማርኛ</button
       <a class="btn nav-cta" href="#contact">Let’s Talk</a>
     </nav>
   </div>
@@ -147,6 +157,30 @@
   </section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> ZENORA Enterprise Group. All rights reserved.</span><span>Your Vision. Our Creativity. Our Global Connections.</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+ <script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
+
+const translations = {
+  'About':'ስለ እኛ',
+  'Divisions':'የስራ ክፍሎች',
+  'Services':'አገልግሎቶች',
+  'Industries':'ዘርፎች',
+  'Contact':'ያግኙን',
+  'Let’s Talk':'እናውራ'
+};
+
+let amharic = false;
+document.getElementById('languageToggle').addEventListener('click',function(){
+  amharic = !amharic;
+  document.querySelectorAll('.links a, .nav-cta').forEach(el=>{
+    const english = el.dataset.english || el.textContent;
+    if(!el.dataset.english) el.dataset.english = english;
+    el.textContent = amharic ? (translations[english] || english) : english;
+  });
+  this.textContent = amharic ? 'English' : 'አማርኛ';
+});
+</script>
 </body>
 </html>
